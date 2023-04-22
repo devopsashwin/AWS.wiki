@@ -42,3 +42,6 @@ AWS responsibility **“Security of the Cloud” **- AWS is responsible for prot
 
 Acceptable user policy:
 https://aws.amazon.com/aup/
+
+Download AWS CLI on windows -> download the msi file ans install it on your local computer
+https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
