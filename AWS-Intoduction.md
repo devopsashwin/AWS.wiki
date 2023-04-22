@@ -35,3 +35,10 @@ Image of Data Center:__
 * PAAS--> Platform as a Service --> Remove the need to taking care of infrastructure , Focus on Deployment and management of Apps
 
 * SAAS-->Software as a Service
+
+
+https://aws.amazon.com/compliance/shared-responsibility-model/
+AWS responsibility **“Security of the Cloud” **- AWS is responsible for protecting the infrastructure that runs all of the services offered in the AWS Cloud. This infrastructure is composed of the hardware, software, networking, and facilities that run AWS Cloud services.
+
+Acceptable user policy:
+https://aws.amazon.com/aup/
