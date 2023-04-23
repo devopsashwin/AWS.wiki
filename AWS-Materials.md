@@ -18,5 +18,7 @@ Bash Tutorial/ Linux :
 https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html
 devops exercises :
 https://github.com/bregman-arie/devops-exercises
-
-
+Shell scripting tutorials:
+https://github.com/techarkit/shell-scripting-tutorial
+https://github.com/techarkit/shell-scripting-tutorialhttps://github.com/techarkit/shell-scripting-tutorial
+https://www.youtube.com/watch?v=7GNUzvjS_mE&list=PL8cE5Nxf6M6b8qW7CSMsdKbEs
