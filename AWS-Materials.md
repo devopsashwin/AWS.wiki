@@ -11,4 +11,7 @@ https://github.com/bregman-arie/devops-exercises/blob/master/certificates/aws-cl
 Devops Resource Company wise:
 https://github.com/bregman-arie/howtheydevops
 
+Penguin Tutor for Network, linux.
+http://www.penguintutor.com/linux/basic-network-reference
+
 
