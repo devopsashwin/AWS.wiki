@@ -16,5 +16,7 @@ http://www.penguintutor.com/linux/basic-network-reference
 
 Bash Tutorial/ Linux :
 https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html
+devops exercises :
+https://github.com/bregman-arie/devops-exercises
 
 
