@@ -14,4 +14,7 @@ https://github.com/bregman-arie/howtheydevops
 Penguin Tutor for Network, linux.
 http://www.penguintutor.com/linux/basic-network-reference
 
+Bash Tutorial/ Linux :
+https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html
+
 
